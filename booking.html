@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f2b">
+  <title>التسجيل وحجز الدورات | أكاديمية بغداد</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container">
+      <span>معاً نحو مهارات تصنع المستقبل</span>
+      <span>بغداد، العراق　·　<a href="tel:+9647700000000">+964 770 000 0000</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="أكاديمية بغداد، الرئيسية">
+        <span class="brand-mark">ب</span>
+        <span class="brand-copy">
+          <strong>أكاديمية بغداد</strong>
+          <small>للتدريب والتطوير المهني</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">الأكاديمية</a>
+        <a href="courses.html">الدورات</a>
+        <a href="schedule.html">المواعيد والأسعار</a>
+        <a href="trainers.html">المدربون</a>
+        <a href="news.html">الأخبار</a>
+        <a href="certificates.html">الشهادات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <div class="nav-action">
+        <a class="btn btn-primary btn-small" href="booking.html">سجّل الآن　↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>　/　التسجيل والحجز
+          </div>
+          <h1>التسجيل وحجز الدورات</h1>
+          <p>اختر الدورة المناسبة واطّلع على خطوات التسجيل. سيُفعّل إرسال الطلب بعد ربط الموقع بالخادم.</p>
+        </div>
+        <div class="page-hero-badge" aria-hidden="true">✎</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <div class="form-card">
+          <div class="section-heading">
+            <span class="eyebrow">طلب تسجيل</span>
+            <h2>ابدأ رحلتك التعليمية</h2>
+            <p>جهّز بياناتك الأساسية ليتمكن فريق الأكاديمية من التواصل معك.</p>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="full-name">الاسم الكامل *</label>
+              <input class="form-control" id="full-name" name="name" required maxlength="100" autocomplete="name" placeholder="الاسم الثلاثي">
+            </div>
+            <div class="field">
+              <label for="phone">رقم الهاتف *</label>
+              <input class="form-control" id="phone" name="phone" required maxlength="30" autocomplete="tel" inputmode="tel" placeholder="07XX XXX XXXX">
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني</label>
+              <input class="form-control" id="email" name="email" type="email" maxlength="120" autocomplete="email" placeholder="name@example.com">
+            </div>
+            <div class="field">
+              <label for="course">الدورة المطلوبة *</label>
+              <select class="form-control" id="course" name="course" required>
+                <option value="">اختر الدورة</option>
+                <option>التسويق الرقمي وصناعة المحتوى</option>
+                <option>تحليل البيانات باستخدام Excel</option>
+                <option>اللغة الإنجليزية للأعمال</option>
+                <option>القيادة وإدارة فرق العمل</option>
+                <option>أساسيات التصميم الجرافيكي</option>
+                <option>إدارة المشاريع الاحترافية</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="attendance">طريقة الحضور</label>
+              <select class="form-control" id="attendance" name="attendance">
+                <option>حضوري في المركز</option>
+                <option>عن بُعد</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="preferred-time">وقت التواصل المناسب</label>
+              <select class="form-control" id="preferred-time" name="time">
+                <option>صباحاً</option>
+                <option>ظهراً</option>
+                <option>مساءً</option>
+                <option>أي وقت</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="booking-note">ملاحظات أو أسئلة</label>
+              <textarea class="form-control" id="booking-note" name="note" maxlength="500" placeholder="أخبرنا بما تود معرفته..."></textarea>
+            </div>
+          </div>
+          <p class="form-note">نموذج توضيحي فقط؛ لا ترسل بيانات شخصية قبل تفعيل الاتصال الآمن بالخادم.</p>
+          <button class="btn btn-primary" type="button" disabled>التسجيل الإلكتروني قيد الربط</button>
+        </div>
+
+        <aside class="info-card">
+          <h3>ماذا يحدث بعد التسجيل؟</h3>
+          <p>بعد تفعيل الخدمة سيتواصل فريقنا لتأكيد توفر المقعد والإجابة عن استفساراتك.</p>
+          <ul>
+            <li>تأكيد موعد الدورة</li>
+            <li>تفاصيل الرسوم وخيارات الدفع</li>
+            <li>إرشادات الحضور أو الدخول الإلكتروني</li>
+          </ul>
+          <p>للمساعدة اتصل بنا:<br><strong>+964 770 000 0000</strong></p>
+          <a class="btn btn-lime btn-small" href="schedule.html">تصفح المواعيد والأسعار</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">ب</span>
+            <span class="brand-copy">
+              <strong>أكاديمية بغداد</strong>
+              <small>للتدريب والتطوير المهني</small>
+            </span>
+          </a>
+          <p>نفتح أبواب المعرفة ونرافقك في رحلة اكتساب المهارات التي تصنع أثراً حقيقياً في حياتك المهنية.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <div class="footer-links">
+            <a href="courses.html">الدورات التدريبية</a>
+            <a href="schedule.html">المواعيد والأسعار</a>
+            <a href="trainers.html">المدربون</a>
+            <a href="news.html">الأخبار والفعاليات</a>
+          </div>
+        </div>
+        <div>
+          <h4>عن الأكاديمية</h4>
+          <div class="footer-links">
+            <a href="about.html">من نحن</a>
+            <a href="certificates.html">الشهادات والإنجازات</a>
+          </div>
+        </div>
+        <div>
+          <h4>تواصل معنا</h4>
+          <div class="footer-links">
+            <a href="tel:+9647700000000">+964 770 000 0000</a>
+            <a href="mailto:info@baghdadacademy.iq">info@baghdadacademy.iq</a>
+            <span>بغداد، العراق</span>
+            <a href="contact.html">أرسل استفسارك ←</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© 2026 أكاديمية بغداد. جميع الحقوق محفوظة.</span>
+        <span>التعلّم اليوم، إنجاز الغد.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
